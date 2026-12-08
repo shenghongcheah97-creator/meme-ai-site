@@ -11,28 +11,44 @@
 </head>
 <body>
 <h1>Privacy Policy - Meme AI Uploader</h1>
-<p>Last updated: 21 October 2026</p>
+<p>Last updated: 8 December 2026</p>
 
 <h2>Who uses this tool</h2>
 <p>Meme AI Uploader is a personal tool used only by its owner to upload their own videos to their own YouTube
 channels. It has no other users.</p>
 
 <h2>What it accesses</h2>
+<p>The tool asks Google for exactly these three permissions:</p>
 <ul>
-  <li>Permission to upload videos to the signed-in YouTube channel (YouTube API scope <code>youtube.upload</code>).</li>
-  <li>The signed-in channel's ID and name, read only to check that a video goes to the right channel
-      (YouTube API scope <code>youtube.readonly</code>).</li>
+  <li>Permission to upload videos to the signed-in YouTube channel, with the title, description and tags the
+      owner approved (YouTube API scope <code>https://www.googleapis.com/auth/youtube.upload</code>).</li>
+  <li>The signed-in channel's ID and name, read only to check that a video goes to the right channel, and the
+      status of an upload, read only to resume an upload that was interrupted
+      (YouTube API scope <code>https://www.googleapis.com/auth/youtube.readonly</code>).</li>
+  <li>Viewing statistics for the owner's own videos on the owner's own channel (views, engaged views, average view
+      duration and percentage, likes, shares, comments and subscribers gained), read from the YouTube Analytics API
+      (scope <code>https://www.googleapis.com/auth/yt-analytics.readonly</code>). They are used only to learn which
+      kinds of videos viewers like, so that better videos can be made for the same channel.</li>
 </ul>
+<p>It does not read any other person's data, comments, messages, subscriptions or account details.</p>
 
 <h2>What it stores, and where</h2>
-<p>Only the sign-in token Google issues and the channel ID, kept on the owner's own computer (as Windows user
-environment variables). Nothing is sent to any server other than Google's own servers. No data is sold, shared
-or used for advertising, and no analytics or tracking is used.</p>
+<p>The sign-in token Google issues and the channel ID are kept only on the owner's own computer, as Windows user
+environment variables. The viewing statistics are kept only in the tool's own files on that same computer.</p>
+<p>To decide what kind of video to make next, the tool may send a short summary of how its own videos performed
+(for example, the view count of a video next to how that video was made) to the AI text model it uses to write
+video ideas (Google Gemini or DeepSeek). No sign-in token, account detail or personal information is ever sent.</p>
+<p>When the YouTube sign-in stops working, the tool sends a short alert with no personal data (for example, "please
+sign in to YouTube again") to the owner's phone through the free notification service
+<a href="https://ntfy.sh">ntfy.sh</a>. Video titles, links, statistics and tokens are never sent there.</p>
+<p>Apart from these, nothing is sent to any server other than Google's own servers. No data is sold, shared with
+anyone else or used for advertising, and the tool does not track anyone.</p>
 
 <h2>How to remove access and data</h2>
 <p>Access can be revoked at any time on the
 <a href="https://security.google.com/settings/security/permissions">Google security settings page</a>.
-The stored token is deleted by removing those environment variables from the computer.</p>
+The stored token is deleted by removing those environment variables from the computer, and the stored
+statistics are deleted by deleting the tool's files.</p>
 
 <h2>YouTube and Google</h2>
 <p>This tool uses YouTube API Services. See the
