@@ -11,14 +11,14 @@
 </head>
 <body>
 <h1>Privacy Policy - Meme AI Uploader</h1>
-<p>Last updated: 8 December 2026</p>
+<p>Last updated: 13 December 2026</p>
 
 <h2>Who uses this tool</h2>
 <p>Meme AI Uploader is a personal tool used only by its owner to upload their own videos to their own YouTube
 channels. It has no other users.</p>
 
 <h2>What it accesses</h2>
-<p>The tool asks Google for exactly these three permissions:</p>
+<p>The tool asks Google for exactly these four permissions:</p>
 <ul>
   <li>Permission to upload videos to the signed-in YouTube channel, with the title, description and tags the
       owner approved (YouTube API scope <code>https://www.googleapis.com/auth/youtube.upload</code>).</li>
@@ -29,6 +29,12 @@ channels. It has no other users.</p>
       duration and percentage, likes, shares, comments and subscribers gained), read from the YouTube Analytics API
       (scope <code>https://www.googleapis.com/auth/yt-analytics.readonly</code>). They are used only to learn which
       kinds of videos viewers like, so that better videos can be made for the same channel.</li>
+  <li>Permission to post one comment under each new video the tool has just uploaded to the owner's own channel
+      (a short question for viewers, written by the owner's tool) (YouTube API scope
+      <code>https://www.googleapis.com/auth/youtube.force-ssl</code>). Google only offers commenting as part of this
+      wider permission, which would also allow editing or deleting videos and comments; the tool never uses it for
+      anything except posting that one comment on its own new uploads. It does not edit or delete any video,
+      and does not read, reply to, edit or delete anyone else's comments.</li>
 </ul>
 <p>It does not read any other person's data, comments, messages, subscriptions or account details.</p>
 
