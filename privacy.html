@@ -33,11 +33,16 @@ On Facebook and Instagram it uses the owner's own Meta app, which is named "Meme
   <li>Permission to post one comment under each new video the tool has just uploaded to the owner's own channel
       (a short question for viewers, written by the owner's tool) (YouTube API scope
       <code>https://www.googleapis.com/auth/youtube.force-ssl</code>). Google only offers commenting as part of this
-      wider permission, which would also allow editing or deleting videos and comments; the tool never uses it for
-      anything except posting that one comment on its own new uploads. It does not edit or delete any video,
-      and does not read, reply to, edit or delete anyone else's comments.</li>
+      wider permission, which would also allow editing or deleting videos and comments; the tool uses it only to post
+      that one comment and to read the answers described next. It does not edit or delete any video, and does not
+      reply to, edit or delete anyone else's comments.</li>
+  <li>About once a week that comment asks viewers what the next video should be about. A few days later the tool reads
+      the public comments under that one video of the owner's own channel, with the same permission, and uses the
+      best-liked suitable idea to choose a topic. It does not save the comments or the names of the people who wrote
+      them; it keeps only the topic it wrote itself and how many ideas it could use.</li>
 </ul>
-<p>It does not read any other person's data, comments, messages, subscriptions or account details.</p>
+<p>Apart from those public comments, it does not read any other person's data, messages, subscriptions or account
+details.</p>
 
 <h2>What it accesses on Facebook and Instagram</h2>
 <p>The owner signs in to Meta with their own Facebook account and chooses their own Pages and the Instagram
@@ -62,7 +67,8 @@ Instagram accounts are kept only on the owner's own computer, as Windows user en
 statistics, and the IDs, links and posting times of the reels, are kept only in the tool's own files on that same computer.</p>
 <p>To decide what kind of video to make next, the tool may send a short summary of how its own videos performed
 (for example, the view count of a video next to how that video was made) to the AI text model it uses to write
-video ideas (Google Gemini or DeepSeek). No sign-in token, account detail or personal information is ever sent.</p>
+video ideas (Google Gemini or DeepSeek). For the weekly question, it also sends that model the text of up to 10
+viewers' ideas, without the names of the people who wrote them. No sign-in token, account detail or name is ever sent.</p>
 <p>When the YouTube or Meta sign-in stops working, the tool sends a short alert with no personal data (for example, "please
 sign in to YouTube again") to the owner's phone through the free notification service
 <a href="https://ntfy.sh">ntfy.sh</a>. Video titles, links, statistics and tokens are never sent there.</p>
